@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWAS Lettings and Property Management — UK &amp; Dubai</title>
+  <meta name="description" content="AWAS helps people find accommodation across the UK and in Dubai, and works with landlords and letting agencies on tenant introductions, property management, and whole-property company lets.">
+  <meta property="og:title" content="AWAS Lettings and Property Management — UK &amp; Dubai">
+  <meta property="og:description" content="Accommodation search across the UK and Dubai, tenant introductions for landlords and agencies, UK property management, and whole-property company lets.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/images/awas-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-default-market="uk">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Single Crisp Material 3 Top App Bar -->
+  <header class="app-bar">
+    <div class="container app-bar-inner">
+      <a class="brand-link" href="index.html" aria-label="AWAS Lettings and Property Management — Home">
+        <img class="brand-mark" src="assets/images/awas-mark.svg" alt="" width="34" height="34">
+        <span class="brand-name">AWAS</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a class="nav-link" href="find-accommodation.html">Find accommodation</a></li>
+          <li><a class="nav-link" href="landlords.html">Landlords</a></li>
+          <li><a class="nav-link" href="agencies.html">Agencies</a></li>
+          <li class="nav-dropdown" data-dropdown>
+            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" data-dropdown-trigger>
+              Locations
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <ul class="nav-menu" data-dropdown-menu>
+              <li>
+                <a href="locations/uk.html">
+                  <strong>United Kingdom (GBP £)</strong>
+                  <span>Nationwide search, management &amp; company lets</span>
+                </a>
+              </li>
+              <li>
+                <a href="locations/dubai.html">
+                  <strong>Dubai (AED)</strong>
+                  <span>Shared accommodation &amp; local property partners</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="about.html">About AWAS</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-link desktop-only" href="resident-support.html">Resident support</a>
+        <a class="mobile-resident-pill" href="resident-support.html">Resident support</a>
+        <a class="btn btn-filled btn-sm desktop-only" href="#enquire">Start enquiry</a>
+        <button class="icon-btn menu-toggle" id="menuOpenBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Material 3 Modal Navigation Drawer -->
+  <div class="drawer-scrim" id="drawerScrim" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="brand-name">AWAS</span>
+      <button class="icon-btn" id="menuCloseBtn" type="button" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <a class="drawer-link highlight" href="resident-support.html">
+        <span>Resident support (repairs &amp; rent)</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+      <div class="drawer-divider"></div>
+      <div class="drawer-group-label">Services</div>
+      <a class="drawer-link" href="index.html" aria-current="page">Home</a>
+      <a class="drawer-link" href="find-accommodation.html">Find accommodation</a>
+      <a class="drawer-link" href="guides/viewing-from-a-distance.html">Viewing from a distance guide</a>
+      <a class="drawer-link" href="landlords.html">Landlords</a>
+      <a class="drawer-link" href="uk/property-management.html">UK property management</a>
+      <a class="drawer-link" href="uk/company-lets.html">UK whole-property company lets</a>
+      <a class="drawer-link" href="agencies.html">Agencies</a>
+      <div class="drawer-group-label">Locations</div>
+      <a class="drawer-link" href="locations/uk.html">United Kingdom (GBP £)</a>
+      <a class="drawer-link" href="locations/dubai.html">Dubai (AED)</a>
+      <div class="drawer-group-label">Company</div>
+      <a class="drawer-link" href="about.html">About AWAS</a>
+      <a class="drawer-link" href="partnerships.html">Partnerships &amp; investor enquiries</a>
+      <a class="drawer-link" href="fees.html">UK fees &amp; terms</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Modern Architectural Hero + Functional Quick-Start Router -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">UK Nationwide &amp; Dubai</p>
+            <h1>AWAS Lettings and Property Management</h1>
+            <p class="lead">AWAS helps people find accommodation across the UK and in Dubai. We also work with landlords and letting agencies, from introducing prospective tenants to managing a property on an owner’s behalf.</p>
+
+            <!-- Functional M3 Quick-Start Action Bar (Carries market & area straight into the right form) -->
+            <form class="hero-router" id="heroRouterForm" aria-label="Go straight to the right AWAS service">
+              <div class="router-modes" role="group" aria-label="Choose what you need">
+                <button class="router-mode-btn" type="button" data-router-mode="tenant" aria-pressed="true">Find accommodation</button>
+                <button class="router-mode-btn" type="button" data-router-mode="landlord" aria-pressed="false">Landlords</button>
+                <button class="router-mode-btn" type="button" data-router-mode="agency" aria-pressed="false">Agencies</button>
+                <button class="router-mode-btn" type="button" data-router-mode="resident" aria-pressed="false">Resident support</button>
+              </div>
+              <div class="router-bar">
+                <label class="sr-only" for="routerMarket">Market</label>
+                <select class="router-select" id="routerMarket" name="market">
+                  <option value="uk">UK (GBP £)</option>
+                  <option value="dubai">Dubai (AED)</option>
+                </select>
+                <label class="sr-only" for="routerQuery">Area, campus, workplace or postcode</label>
+                <input class="router-input" id="routerQuery" name="area" type="text" placeholder="City, university campus, workplace or station…">
+                <button class="btn btn-filled" id="routerSubmit" type="submit">Start search</button>
+              </div>
+            </form>
+
+            <div class="hero-meta-row">
+              <span class="hero-meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                Enquiries welcome from every background, in Nepali or English
+              </span>
+              <span class="hero-meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                Free UK tenant search &amp; live video viewings
+              </span>
+            </div>
+          </div>
+
+          <figure class="hero-figure">
+            <div class="hero-media">
+              <!-- Replace with cleared AWAS residential interior photograph before launch -->
+              <img src="assets/images/hero-uk-home.jpg" alt="Sunlit UK residential living room with sash windows and oak floors" width="1280" height="720" fetchpriority="high">
+            </div>
+            <figcaption class="photo-caption">
+              <span>Rooms, flats, student residences &amp; managed homes</span>
+              <span>UK &amp; Dubai</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Material 3 Tabbed Showcase: How AWAS Works -->
+    <section class="section surface-low" id="services">
+      <div class="container">
+        <p class="eyebrow">How AWAS works</p>
+        <h2>Four clear ways to work with us</h2>
+        <p class="lead">Whether you are searching for a room, referring applicants to a letting office, or handing over day-to-day property management, every role is defined in writing.</p>
+
+        <div class="m3-tabs" role="tablist" aria-label="AWAS core services" style="margin-top: 28px;">
+          <button class="m3-tab" id="svcTabSearch" role="tab" type="button" aria-selected="true" aria-controls="svcPanelSearch" tabindex="0">Accommodation search</button>
+          <button class="m3-tab" id="svcTabIntro" role="tab" type="button" aria-selected="false" aria-controls="svcPanelIntro" tabindex="-1">Tenant introductions</button>
+          <button class="m3-tab" id="svcTabMgmt" role="tab" type="button" aria-selected="false" aria-controls="svcPanelMgmt" tabindex="-1">UK property management</button>
+          <button class="m3-tab" id="svcTabCompany" role="tab" type="button" aria-selected="false" aria-controls="svcPanelCompany" tabindex="-1">UK company lets</button>
+        </div>
+
+        <!-- Tab 1: Accommodation search -->
+        <div id="svcPanelSearch" role="tabpanel" aria-labelledby="svcTabSearch">
+          <div class="service-panel-grid">
+            <div>
+              <h3>Find accommodation</h3>
+              <p class="lead" style="margin-top: 12px;">Start with the campus, workplace or station you need to reach, your monthly budget and your move-in date. We can help you find a room, a flat or a whole home. If you’re studying, we can also help you arrange university accommodation or explore a privately managed student residence.</p>
+              <ul class="check-list">
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>UK search and matching service is free for tenants.</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Live video viewings and housemate introductions available.</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>University halls and private student residence application guidance.</span></li>
+              </ul>
+              <div class="btn-group">
+                <a class="btn btn-filled" href="find-accommodation.html">Find accommodation</a>
+                <a class="btn btn-outlined" href="guides/viewing-from-a-distance.html">Read the viewing guide</a>
+              </div>
+            </div>
+            <div class="feature-media">
+              <!-- Replace with cleared AWAS handover / viewing photo before launch -->
+              <img src="assets/images/move-in-handover.jpg" alt="House keys ready on an oak dining table in a bright residential flat" width="1024" height="768" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Tenant introductions -->
+        <div id="svcPanelIntro" class="hidden" role="tabpanel" aria-labelledby="svcTabIntro">
+          <div class="service-panel-grid">
+            <div>
+              <h3>Tenant introductions for landlords and letting agencies</h3>
+              <p class="lead" style="margin-top: 12px;">Have a room or property to let? We speak to applicants about budget, timing, commute and household size. With their permission, we pass a suitable enquiry to the landlord or agency negotiator, who takes over the letting.</p>
+              <ul class="check-list">
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Clear summary of match, availability, and remote viewing needs.</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Agencies choose the exact handover point and keep their landlord relationship.</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Available across the UK (GBP) and in Dubai (AED).</span></li>
+              </ul>
+              <div class="btn-group">
+                <a class="btn btn-filled" href="landlords.html">Discuss a property</a>
+                <a class="btn btn-outlined" href="agencies.html">Agency introductions</a>
+              </div>
+            </div>
+            <div class="feature-media">
+              <img src="assets/images/uk-neighbourhood.jpg" alt="Tree-lined British residential townhouse street in morning light" width="1024" height="768" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: UK property management -->
+        <div id="svcPanelMgmt" class="hidden" role="tabpanel" aria-labelledby="svcTabMgmt">
+          <div class="service-panel-grid">
+            <div>
+              <h3>UK property management</h3>
+              <p class="lead" style="margin-top: 12px;">You remain the landlord and appoint AWAS under a written management agreement. Agreed work can include rent collection, maintenance coordination, safety record checks, reporting, and end-of-tenancy check-out.</p>
+              <ul class="check-list">
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Structured handover of existing tenants, inventories, and safety records.</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Agreed spending authority for repairs and transparent rent statements.</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Dedicated resident support route for leaks, rent queries, and check-out.</span></li>
+              </ul>
+              <div class="btn-group">
+                <a class="btn btn-filled" href="uk/property-management.html">Explore UK property management</a>
+                <a class="btn btn-outlined" href="resident-support.html">See resident support</a>
+              </div>
+            </div>
+            <div class="feature-media">
+              <img src="assets/images/hero-uk-home.jpg" alt="Modern refurbished UK residential living room" width="1280" height="720" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: UK company lets -->
+        <div id="svcPanelCompany" class="hidden" role="tabpanel" aria-labelledby="svcTabCompany">
+          <div class="service-panel-grid">
+            <div>
+              <h3>UK whole-property company lets</h3>
+              <p class="lead" style="margin-top: 12px;">For a suitable UK property, AWAS becomes your tenant under a written company agreement that expressly permits the intended occupation. We pay you the agreed rent and manage the home and its occupants.</p>
+              <ul class="check-list">
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Under agreed guaranteed-rent terms, a vacant room is our cost.</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Assessed on real figures, licensing, occupancy limits, and consents first.</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Two-year terms available where the property and terms suit both parties.</span></li>
+              </ul>
+              <div class="btn-group">
+                <a class="btn btn-filled" href="uk/company-lets.html">Discuss a UK company let</a>
+                <a class="btn btn-outlined" href="landlords.html">Compare landlord options</a>
+              </div>
+            </div>
+            <div class="feature-media">
+              <img src="assets/images/uk-neighbourhood.jpg" alt="Classic UK residential street of brick townhouses" width="1024" height="768" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Where We Work: UK Nationwide & Dubai -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Where we work</p>
+        <h2>UK nationwide and live in Dubai</h2>
+        <p class="lead">For accommodation anywhere in the UK, tell us the area you have in mind. In Dubai, speak to our local team about shared accommodation or a property you own or represent. If you’re viewing from overseas, ask about a video call so you can see the space and put your questions to someone there.</p>
+
+        <div class="market-grid">
+          <article class="market-card">
+            <div class="market-card-media">
+              <!-- Replace with cleared AWAS UK property photo before launch -->
+              <img src="assets/images/uk-neighbourhood.jpg" alt="Leafy British residential street of townhouses in morning light" width="1024" height="768" loading="lazy">
+            </div>
+            <div class="market-card-body">
+              <div class="market-meta">
+                <h3>United Kingdom</h3>
+                <span class="currency-pill tabular">GBP £</span>
+              </div>
+              <p>Nationwide search for rooms, flats, whole homes, university halls and private student residences — alongside tenant introductions, property management, and whole-property company lets.</p>
+              <div class="market-card-actions">
+                <a class="btn btn-filled btn-sm" href="locations/uk.html">Explore UK</a>
+                <a class="btn btn-outlined btn-sm" href="find-accommodation.html?market=uk">Find UK home</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="market-card">
+            <div class="market-card-media">
+              <!-- Replace with cleared AWAS Dubai property photo before launch -->
+              <img src="assets/images/dubai-residence.jpg" alt="Bright modern residential living space in Dubai in soft daylight" width="1024" height="768" loading="lazy">
+            </div>
+            <div class="market-card-body">
+              <div class="market-meta">
+                <h3>Dubai</h3>
+                <span class="currency-pill tabular">AED</span>
+              </div>
+              <p>Speak directly to our local Dubai team about shared accommodation or a property you own or represent. Enquire from overseas or while already living locally.</p>
+              <div class="market-card-actions">
+                <a class="btn btn-filled btn-sm" href="locations/dubai.html">Explore Dubai</a>
+                <a class="btn btn-outlined btn-sm" href="locations/dubai.html#dubai-enquiry">Enquire in Dubai</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Context-Aware Direct Enquiry Section -->
+    <section class="section surface-low" id="enquire">
+      <div class="container">
+        <div class="enquiry-layout">
+          <div>
+            <p class="eyebrow">Direct enquiry</p>
+            <h2>Reach the right team</h2>
+            <p class="lead">Select your destination and service. Many people find us through the Nepalese community, and we welcome enquiries from every background in Nepali or English.</p>
+
+            <div style="margin-top: 24px;">
+              <span class="m3-label" style="display: block; margin-bottom: 8px;">Market</span>
+              <div class="segmented" role="group" aria-label="Choose market">
+                <button class="segmented-btn" type="button" data-market-btn="uk" aria-pressed="true">UK (GBP £)</button>
+                <button class="segmented-btn" type="button" data-market-btn="dubai" aria-pressed="false">Dubai (AED)</button>
+              </div>
+            </div>
+
+            <div class="whatsapp-card">
+              <h3>Current resident or prefer WhatsApp?</h3>
+              <p>If AWAS manages your home and you need to report a repair or check rent, go straight to <a href="resident-support.html" style="font-weight: 600; color: var(--md-sys-color-primary);">Resident support</a>. For quick questions, message us on WhatsApp.</p>
+              <a class="btn btn-tonal btn-sm" data-market-whatsapp href="https://wa.me/447549315735?text=Namaste%20AWAS%2C%20I%20have%20a%20UK%20enquiry" target="_blank" rel="noopener">
+                <span data-wa-text>WhatsApp UK team</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="form-surface">
+            <div style="margin-bottom: 20px;">
+              <div class="segmented" role="tablist" aria-label="Enquiry type" style="width: 100%; display: grid; grid-template-columns: 1fr 1fr;">
+                <button class="segmented-btn" id="tabTenant" role="tab" type="button" aria-selected="true" aria-controls="panelTenant" tabindex="0">Find accommodation</button>
+                <button class="segmented-btn" id="tabProperty" role="tab" type="button" aria-selected="false" aria-controls="panelProperty" tabindex="-1">Landlord or agency</button>
+              </div>
+            </div>
+
+            <!-- TENANT FORM -->
+            <div id="panelTenant" role="tabpanel" aria-labelledby="tabTenant">
+              <form class="m3-form" data-awas-form="tenant" action="#" method="POST" novalidate>
+                <input type="hidden" name="Market" data-market-input value="United Kingdom">
+                <input type="hidden" name="Team" value="Accommodation">
+                <input type="hidden" name="Accommodation_Preference" id="homeAccommPref" value="Open to options">
+
+                <div class="form-meta-bar">
+                  <span>Routing to: <strong>Accommodation team</strong></span>
+                  <span data-market-summary class="tabular">United Kingdom (GBP)</span>
+                </div>
+
+                <div class="error-summary" data-error-summary tabindex="-1" role="alert">
+                  <h3>Please check the highlighted fields</h3>
+                  <ul></ul>
+                </div>
+
+                <div class="field-row">
+                  <div class="m3-field">
+                    <label class="m3-label" for="htName">Full name <span class="m3-req" aria-hidden="true">*</span></label>
+                    <input class="m3-input" id="htName" name="Name" type="text" required autocomplete="name" data-error-id="htNameErr" data-error-required="Enter your full name.">
+                    <span class="m3-error-text" id="htNameErr" aria-live="polite"></span>
+                  </div>
+                  <div class="m3-field">
+                    <label class="m3-label" for="htContact">Preferred contact (WhatsApp or email) <span class="m3-req" aria-hidden="true">*</span></label>
+                    <input class="m3-input" id="htContact" name="Contact" type="text" required data-error-id="htContactErr" data-error-required="Enter a WhatsApp number or email address.">
+                    <span class="m3-error-text" id="htContactErr" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <div class="m3-field">
+                  <label class="m3-label" for="htArea">Area, campus, workplace or station <span class="m3-req" aria-hidden="true">*</span></label>
+                  <input class="m3-input" id="htArea" name="Area_or_Campus" type="text" required data-area-input placeholder="e.g. Zone 3 London, Manchester, University of Leeds" data-error-id="htAreaErr" data-error-required="Tell us the area, campus or station you need to reach.">
+                  <span class="m3-error-text" id="htAreaErr" aria-live="polite"></span>
+                </div>
+
+                <div class="field-row">
+                  <div class="m3-field">
+                    <label class="m3-label" for="htBudget">Monthly budget (<span data-currency-label>GBP</span>) <span class="m3-req" aria-hidden="true">*</span></label>
+                    <input class="m3-input tabular" id="htBudget" name="Monthly_Budget" type="text" required data-budget-input placeholder="e.g. £750 per month including bills" data-error-id="htBudgetErr" data-error-required="Enter your approximate monthly budget.">
+                    <span class="m3-error-text" id="htBudgetErr" aria-live="polite"></span>
+                  </div>
+                  <div class="m3-field">
+                    <label class="m3-label" for="htMove">Target move-in date <span class="m3-req" aria-hidden="true">*</span></label>
+                    <input class="m3-input" id="htMove" name="Move_In_Date" type="text" required placeholder="e.g. Mid-September or flexible" data-error-id="htMoveErr" data-error-required="Tell us when you plan to move in.">
+                    <span class="m3-error-text" id="htMoveErr" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <div class="m3-field">
+                  <span class="m3-label">Accommodation preference</span>
+                  <div class="chip-group" data-chip-group="home-accomm" data-chip-target="homeAccommPref">
+                    <button class="chip selected" type="button" data-chip-value="Open to options" aria-pressed="true">Open to options</button>
+                    <button class="chip" type="button" data-chip-value="Room" aria-pressed="false">Room</button>
+                    <button class="chip" type="button" data-chip-value="Whole home" aria-pressed="false">Whole home</button>
+                    <button class="chip" type="button" data-chip-value="University accommodation" aria-pressed="false">University accommodation</button>
+                    <button class="chip" type="button" data-chip-value="Private student residence" aria-pressed="false">Private student residence</button>
+                  </div>
+                </div>
+
+                <button class="btn btn-filled" type="submit">Start my accommodation search</button>
+                <p class="m3-helper">A general enquiry only needs your preferences and contact details. Application documents are collected later.</p>
+              </form>
+
+              <div class="form-success" data-form-success="tenant" tabindex="-1" role="status" aria-live="polite">
+                <h3>Enquiry received</h3>
+                <p></p>
+              </div>
+            </div>
+
+            <!-- LANDLORD / AGENCY FORM -->
+            <div id="panelProperty" class="hidden" role="tabpanel" aria-labelledby="tabProperty">
+              <form class="m3-form" data-awas-form="property" action="#" method="POST" novalidate>
+                <input type="hidden" name="Market" data-market-input value="United Kingdom">
+                <input type="hidden" name="Team" value="Property or agency partnerships">
+                <input type="hidden" name="Service_Wanted" id="homePropService" value="Tenant introductions">
+
+                <div class="form-meta-bar">
+                  <span>Routing to: <strong>Property &amp; agency team</strong></span>
+                  <span data-market-summary class="tabular">United Kingdom (GBP)</span>
+                </div>
+
+                <div class="error-summary" data-error-summary tabindex="-1" role="alert">
+                  <h3>Please check the highlighted fields</h3>
+                  <ul></ul>
+                </div>
+
+                <div class="m3-field">
+                  <span class="m3-label">Service wanted</span>
+                  <div class="chip-group" data-chip-group="property-service" data-chip-target="homePropService">
+                    <button class="chip selected" type="button" data-chip-value="Tenant introductions" aria-pressed="true">Tenant introductions</button>
+                    <button class="chip" type="button" data-chip-value="Agency introductions" aria-pressed="false">Agency introductions</button>
+                    <button class="chip" type="button" data-chip-value="UK property management" data-uk-only aria-pressed="false">UK property management</button>
+                    <button class="chip" type="button" data-chip-value="UK whole-property company let" data-uk-only aria-pressed="false">UK company let</button>
+                  </div>
+                </div>
+
+                <div class="field-row">
+                  <div class="m3-field">
+                    <label class="m3-label" for="hpName">Full name <span class="m3-req" aria-hidden="true">*</span></label>
+                    <input class="m3-input" id="hpName" name="Name" type="text" required autocomplete="name" data-error-id="hpNameErr" data-error-required="Enter your name.">
+                    <span class="m3-error-text" id="hpNameErr" aria-live="polite"></span>
+                  </div>
+                  <div class="m3-field">
+                    <label class="m3-label" for="hpContact">Phone or email <span class="m3-req" aria-hidden="true">*</span></label>
+                    <input class="m3-input" id="hpContact" name="Contact" type="text" required data-error-id="hpContactErr" data-error-required="Enter a phone number or email address.">
+                    <span class="m3-error-text" id="hpContactErr" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <div class="field-row">
+                  <div class="m3-field">
+                    <label class="m3-label" for="hpArea">Property area or postcode <span class="m3-req" aria-hidden="true">*</span></label>
+                    <input class="m3-input" id="hpArea" name="Area" type="text" required data-area-input placeholder="e.g. Zone 3 London, Manchester" data-error-id="hpAreaErr" data-error-required="Enter the property area or postcode.">
+                    <span class="m3-error-text" id="hpAreaErr" aria-live="polite"></span>
+                  </div>
+                  <div class="m3-field">
+                    <label class="m3-label" for="hpRent">Asking rent (<span data-currency-label>GBP</span>)</label>
+                    <input class="m3-input tabular" id="hpRent" name="Rent" type="text" data-rent-input placeholder="e.g. £1,800 pcm or £750 per room">
+                  </div>
+                </div>
+
+                <div id="agencyExtraFields" class="m3-field hidden">
+                  <label class="m3-label" for="hpListing">Listing link &amp; preferred handover point (for letting agencies)</label>
+                  <input class="m3-input" id="hpListing" name="Agency_Listing_And_Handover" type="text" placeholder="URL and negotiator contact / viewing handover preference">
+                </div>
+
+                <button class="btn btn-filled" type="submit">Send property details</button>
+              </form>
+
+              <div class="form-success" data-form-success="property" tabindex="-1" role="status" aria-live="polite">
+                <h3>Property details received</h3>
+                <p></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-link" href="index.html" style="padding: 0;">
+            <img class="brand-mark" src="assets/images/awas-mark.svg" alt="" width="34" height="34">
+            <span class="brand-name" style="color: #fff;">AWAS</span>
+          </a>
+          <p>AWAS (आवास) Lettings and Property Management. Accommodation across the UK and Dubai, tenant introductions, UK property management, and company lets.</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Accommodation</h2>
+          <ul>
+            <li><a href="find-accommodation.html">Find accommodation</a></li>
+            <li><a href="guides/viewing-from-a-distance.html">Viewing from a distance</a></li>
+            <li><a href="resident-support.html">Resident support</a></li>
+            <li><a href="locations/uk.html">United Kingdom (GBP)</a></li>
+            <li><a href="locations/dubai.html">Dubai (AED)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Landlords &amp; Agencies</h2>
+          <ul>
+            <li><a href="landlords.html">Landlords overview</a></li>
+            <li><a href="agencies.html">Letting agencies</a></li>
+            <li><a href="uk/property-management.html">UK property management</a></li>
+            <li><a href="uk/company-lets.html">UK company lets</a></li>
+            <li><a href="fees.html">UK fees &amp; terms</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Company</h2>
+          <ul>
+            <li><a href="about.html">About AWAS</a></li>
+            <li><a href="partnerships.html">Partnerships &amp; investors</a></li>
+            <li><a href="partnerships.html#careers">Careers</a></li>
+            <li><a href="privacy.html">Privacy notice</a></li>
+            <li><a href="privacy.html#complaints">Complaints procedure</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Contact</h2>
+          <ul>
+            <li><a href="mailto:info@awaslet.co.uk">info@awaslet.co.uk</a></li>
+            <li><a href="https://wa.me/447549315735" target="_blank" rel="noopener">WhatsApp (UK)</a></li>
+            <li><a href="locations/dubai.html#dubai-enquiry">Dubai local team</a></li>
+            <li><a href="https://www.instagram.com/awas.let" target="_blank" rel="noopener">Instagram (@awas.let)</a></li>
+            <li><a href="about.html#contact-channels">LinkedIn (AWAS)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <!-- Publication note: insert confirmed registered company details, redress scheme & CMP details before launch -->
+        <p class="footer-compliance-note">AWAS Lettings and Property Management. Registered company details, applicable UK redress scheme membership, and client money protection (CMP) details should be confirmed on the <a href="fees.html" style="color: #dbe6e0;">UK fees &amp; regulatory details</a> page prior to publication.</p>
+        <div class="footer-bottom-row">
+          <span>&copy; 2026 AWAS. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="fees.html">UK Fees</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="privacy.html#complaints">Complaints</a>
+            <a href="resident-support.html">Resident support</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

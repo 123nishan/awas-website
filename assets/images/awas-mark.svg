@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="AWAS emblem">
+  <rect width="64" height="64" rx="16" fill="#1E4438"/>
+  <circle cx="32" cy="14" r="2.2" fill="#DFB56E"/>
+  <path d="M22 24L32 17L42 24" stroke="#DFB56E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 32L32 21L48 32" stroke="#FAF8F4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 31V47H43V31" stroke="#FAF8F4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28.5 47V37.5C28.5 35.84 29.84 34.5 31.5 34.5H32.5C34.16 34.5 35.5 35.84 35.5 37.5V47" stroke="#DFB56E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 47H49" stroke="#DFB56E" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

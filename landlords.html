@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landlords — AWAS Lettings and Property Management</title>
+  <meta name="description" content="Let your property with AWAS: tenant introductions across the UK and Dubai, UK property management, or whole-property company lets with agreed rent.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/awas-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-default-market="uk">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="app-bar">
+    <div class="container app-bar-inner">
+      <a class="brand-link" href="index.html">
+        <img class="brand-mark" src="assets/images/awas-mark.svg" alt="" width="34" height="34">
+        <span class="brand-name">AWAS</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a class="nav-link" href="find-accommodation.html">Find accommodation</a></li>
+          <li><a class="nav-link" href="landlords.html" aria-current="page">Landlords</a></li>
+          <li><a class="nav-link" href="agencies.html">Agencies</a></li>
+          <li class="nav-dropdown" data-dropdown>
+            <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true" data-dropdown-trigger>
+              Locations
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <ul class="nav-menu" data-dropdown-menu>
+              <li><a href="locations/uk.html"><strong>United Kingdom (GBP £)</strong><span>Nationwide search, management &amp; company lets</span></a></li>
+              <li><a href="locations/dubai.html"><strong>Dubai (AED)</strong><span>Shared accommodation &amp; local property partners</span></a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="about.html">About AWAS</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        
+        <a class="nav-link desktop-only" href="resident-support.html">Resident support</a>
+        <a class="mobile-resident-pill" href="resident-support.html">Resident support</a>
+        <a class="btn btn-filled btn-sm desktop-only" href="#landlord-form">Discuss a property</a>
+        <button class="icon-btn menu-toggle" id="menuOpenBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-scrim" id="drawerScrim" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="brand-name">AWAS</span>
+      <button class="icon-btn" id="menuCloseBtn" type="button" aria-label="Close menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <a class="drawer-link highlight" href="resident-support.html"><span>Resident support</span><span aria-hidden="true">&rarr;</span></a>
+      <div class="drawer-divider"></div>
+      <a class="drawer-link" href="index.html">Home</a>
+      <a class="drawer-link" href="find-accommodation.html">Find accommodation</a>
+      <a class="drawer-link" href="landlords.html" aria-current="page">Landlords</a>
+      <a class="drawer-link" href="uk/property-management.html">UK property management</a>
+      <a class="drawer-link" href="uk/company-lets.html">UK whole-property company lets</a>
+      <a class="drawer-link" href="agencies.html">Agencies</a>
+      <a class="drawer-link" href="locations/uk.html">United Kingdom</a>
+      <a class="drawer-link" href="locations/dubai.html">Dubai</a>
+      <a class="drawer-link" href="about.html">About AWAS</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumbs">
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Landlords</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">Landlords</p>
+        <h1>Let your property with AWAS</h1>
+        <p class="lead">Some landlords have a single room to fill and want to handle the letting themselves. Others want someone to collect rent and take the call when a leak appears. Tell us where the property is and which responsibilities you want us to take on. In the UK we can also consider renting the whole property directly from you.</p>
+        <div class="btn-group">
+          <a class="btn btn-filled" href="#landlord-form" data-preselect-target="property-service" data-preselect-value="Tenant introductions">Request tenant introductions</a>
+          <a class="btn btn-tonal" href="uk/property-management.html">Explore UK property management</a>
+          <a class="btn btn-outlined" href="uk/company-lets.html">Discuss a UK company let</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Comparison Matrix (Breaks card monotony & clarifies 3 distinct models) -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Compare landlord options</p>
+        <h2>Choose how much AWAS handles</h2>
+        <p class="lead">Every service has clear written terms before you decide. View our <a href="fees.html" style="font-weight: 600; color: var(--md-sys-color-primary);">UK fee schedule</a> or start with your property details below.</p>
+
+        <div class="table-wrap" role="region" aria-label="Comparison of AWAS landlord services" tabindex="0">
+          <table class="m3-table">
+            <thead>
+              <tr>
+                <th scope="col">Service</th>
+                <th scope="col">Markets</th>
+                <th scope="col">Who is the landlord?</th>
+                <th scope="col">Day-to-day running</th>
+                <th scope="col">Void risk</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Tenant introductions</td>
+                <td>UK &amp; Dubai</td>
+                <td>You (or your agent handles the letting directly)</td>
+                <td>You handle checks, tenancy agreement &amp; management</td>
+                <td>Remains with landlord</td>
+              </tr>
+              <tr>
+                <td>UK property management</td>
+                <td>United Kingdom</td>
+                <td>You remain the landlord; AWAS acts as managing agent</td>
+                <td>AWAS handles agreed rent collection, repairs &amp; reporting</td>
+                <td>Remains with landlord</td>
+              </tr>
+              <tr>
+                <td>UK whole-property company let</td>
+                <td>United Kingdom</td>
+                <td>AWAS becomes your tenant under a written company agreement</td>
+                <td>AWAS places occupants (with written permission) &amp; runs the home</td>
+                <td>Vacant room is AWAS’s cost under agreed terms</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Breakdown (Editorial Sticky Split) -->
+    <section class="section surface-low">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-sticky">
+            <figure class="feature-media" style="margin: 0 0 24px;">
+              <!-- Replace with cleared AWAS residential photo before launch -->
+              <img src="assets/images/uk-neighbourhood.jpg" alt="Residential street of classic UK brick townhouses in morning light" width="1024" height="768" loading="lazy">
+            </figure>
+            <p class="eyebrow">Start with the property</p>
+            <p class="muted">Send the area, layout, current occupancy, asking rent and earliest available date. Tell us if an agent already represents you or anyone is still living there. We’ll discuss which services are available for the property and set out the proposed terms before you decide.</p>
+          </div>
+
+          <ul class="spec-list">
+            <li class="spec-item">
+                <h3>Tenant introductions</h3>
+                <p>Give us the location, asking rent, bills, available date and property details. We speak to people looking in that area and, with their permission, introduce those whose budget, timing and household fit. You decide which applications to progress. You or your appointed agent handle the agreed checks and arrange the tenancy directly with the applicant.</p>
+              </li>
+            <li class="spec-item">
+                <h3>UK property management</h3>
+                <p>You remain the landlord and appoint AWAS to carry out agreed work on your behalf. That can include move-in arrangements, rent collection, tenant communication, inspections, maintenance coordination and end-of-tenancy handover. We agree the fees, spending authority and reporting arrangements with you in writing.</p>
+                <p style="margin-top: 10px;"><a href="uk/property-management.html" style="font-weight: 600; color: var(--md-sys-color-primary);">Explore UK property management &rarr;</a></p>
+              </li>
+            <li class="spec-item">
+                <h3>UK whole-property company lets</h3>
+                <p>For a suitable property, AWAS can become your tenant under a written company agreement that expressly permits the intended occupation. AWAS pays you the agreed rent and manages the occupants. Under our agreed guaranteed-rent terms, a vacant room is our cost. We assess each property before making an offer.</p>
+                <p style="margin-top: 10px;"><a href="uk/company-lets.html" style="font-weight: 600; color: var(--md-sys-color-primary);">Discuss a UK company let &rarr;</a></p>
+              </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Landlord Enquiry Form -->
+    <section class="section" id="landlord-form">
+      <div class="container">
+        <div class="enquiry-layout">
+          <div>
+            <p class="eyebrow">Property enquiry</p>
+            <h2>Send your property details</h2>
+            <p class="lead">Tell us where the property is and which service you’re considering. We’ll review the details and set out proposed terms before you decide.</p>
+
+            <div style="margin-top: 24px;">
+              <span class="m3-label" style="display: block; margin-bottom: 8px;">Property market</span>
+              <div class="segmented" role="group" aria-label="Choose market">
+                <button class="segmented-btn" type="button" data-market-btn="uk" aria-pressed="true">United Kingdom (GBP £)</button>
+                <button class="segmented-btn" type="button" data-market-btn="dubai" aria-pressed="false">Dubai (AED)</button>
+              </div>
+            </div>
+
+            <div class="whatsapp-card">
+              <h3>Are you a letting agency?</h3>
+              <p>If you represent the owner and want pre-qualified applicants sent directly to your negotiator, use our dedicated <a href="agencies.html" style="font-weight: 600; color: var(--md-sys-color-primary);">Agencies page</a>.</p>
+            </div>
+          </div>
+
+          <div class="form-surface">
+            <form class="m3-form" data-awas-form="property" action="#" method="POST" novalidate>
+              <input type="hidden" name="Market" data-market-input value="United Kingdom">
+              <input type="hidden" name="Team" value="Property or agency partnerships">
+              <input type="hidden" name="Service_Wanted" id="landlordServiceInput" value="Tenant introductions">
+
+              <div class="form-meta-bar">
+                <span>Team: <strong>Property partnerships</strong></span>
+                <span data-market-summary class="tabular">United Kingdom (GBP)</span>
+              </div>
+
+              <div class="error-summary" data-error-summary tabindex="-1" role="alert">
+                <h3>Please check the highlighted fields</h3>
+                <ul></ul>
+              </div>
+
+              <div class="m3-field">
+                <span class="m3-label">Service wanted</span>
+                <div class="chip-group" data-chip-group="property-service" data-chip-target="landlordServiceInput" data-param-key="service">
+                  <button class="chip selected" type="button" data-chip-value="Tenant introductions" data-chip-slug="introductions" aria-pressed="true">Tenant introductions</button>
+                  <button class="chip" type="button" data-chip-value="UK property management" data-chip-slug="management" data-uk-only aria-pressed="false">UK property management</button>
+                  <button class="chip" type="button" data-chip-value="UK whole-property company let" data-chip-slug="company-let" data-uk-only aria-pressed="false">UK company let</button>
+                  <button class="chip" type="button" data-chip-value="Not sure yet — advise me" data-chip-slug="unsure" aria-pressed="false">Advise me</button>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="m3-field">
+                  <label class="m3-label" for="lName">Full name <span class="m3-req" aria-hidden="true">*</span></label>
+                  <input class="m3-input" id="lName" name="Name" type="text" required autocomplete="name" data-error-id="lNameErr" data-error-required="Enter your full name.">
+                  <span class="m3-error-text" id="lNameErr" aria-live="polite"></span>
+                </div>
+                <div class="m3-field">
+                  <label class="m3-label" for="lContact">Phone or email <span class="m3-req" aria-hidden="true">*</span></label>
+                  <input class="m3-input" id="lContact" name="Contact" type="text" required data-error-id="lContactErr" data-error-required="Enter your phone number or email address.">
+                  <span class="m3-error-text" id="lContactErr" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="m3-field">
+                  <label class="m3-label" for="lArea">Property area or postcode <span class="m3-req" aria-hidden="true">*</span></label>
+                  <input class="m3-input" id="lArea" name="Area" type="text" required data-area-input placeholder="e.g. Zone 3 London, Manchester" data-error-id="lAreaErr" data-error-required="Enter the property area or postcode.">
+                  <span class="m3-error-text" id="lAreaErr" aria-live="polite"></span>
+                </div>
+                <div class="m3-field">
+                  <label class="m3-label" for="lType">Property type &amp; layout <span class="m3-req" aria-hidden="true">*</span></label>
+                  <select class="m3-select" id="lType" name="Property_Type" required data-error-id="lTypeErr" data-error-required="Select the property type.">
+                    <option value="">Choose one</option>
+                    <option>Single room / rooms in a shared house</option>
+                    <option>Studio or 1-bed flat</option>
+                    <option>2–3 bed flat or house</option>
+                    <option>4+ bed house / HMO</option>
+                    <option>Multiple properties</option>
+                  </select>
+                  <span class="m3-error-text" id="lTypeErr" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="m3-field">
+                  <label class="m3-label" for="lRent">Asking rent (<span data-currency-label>GBP</span>)</label>
+                  <input class="m3-input tabular" id="lRent" name="Rent" type="text" data-rent-input placeholder="e.g. £1,800 pcm or £750 per room">
+                </div>
+                <div class="m3-field">
+                  <label class="m3-label" for="lAvail">Earliest available date</label>
+                  <input class="m3-input" id="lAvail" name="Available_Date" type="text" placeholder="e.g. Available now or 1 October 2026">
+                </div>
+              </div>
+
+              <div class="m3-field">
+                <label class="m3-label" for="lNotes">Current occupancy, bills, or existing agent (optional)</label>
+                <textarea class="m3-textarea" id="lNotes" name="Notes" placeholder="Tell us if tenants are currently living there, whether bills are included, or if an agent already represents you."></textarea>
+              </div>
+
+              <button class="btn btn-filled" type="submit">Send property details</button>
+            </form>
+
+            <div class="form-success" data-form-success="property" tabindex="-1" role="status" aria-live="polite">
+              <h3>Property details received</h3>
+              <p></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-legal" style="padding-top: 0;">
+        <div class="footer-bottom-row">
+          <span>&copy; 2026 AWAS Lettings and Property Management.</span>
+          <div class="footer-bottom-links">
+            <a href="index.html">Home</a>
+            <a href="uk/property-management.html">UK Management</a>
+            <a href="uk/company-lets.html">UK Company Lets</a>
+            <a href="fees.html">UK Fees</a>
+            <a href="privacy.html">Privacy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
+
+
