@@ -2,7 +2,7 @@ name: Deploy static site to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, codex/awas-visual-refresh]
   workflow_dispatch:
 
 permissions:
@@ -21,14 +21,27 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out production branch
         uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main-source
+      - name: Check out preview branch
+        uses: actions/checkout@v4
+        with:
+          ref: codex/awas-visual-refresh
+          path: preview-source
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Assemble production and preview sites
+        run: |
+          mkdir -p site/preview
+          rsync -a --exclude='.git' main-source/ site/
+          rsync -a --exclude='.git' preview-source/ site/preview/
       - name: Upload site files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
